@@ -39,7 +39,8 @@
       "url": "https://opensource.org/licenses/MIT"
     }
   ],
-  "main": "./lib",
+  "type": "commonjs",
+  "exports": "./lib/index.js",
   "dependencies": {
     "debug": "~4",
     "ufid": "~2.0.1"

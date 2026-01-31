@@ -39,13 +39,14 @@
       "url": "https://opensource.org/licenses/MIT"
     }
   ],
-  "main": "./lib",
+  "type": "commonjs",
+  "exports": "./lib/index.js",
   "dependencies": {
     "debug": "~4",
-    "ufid": "~1"
+    "ufid": "~2.0.1"
   },
   "devDependencies": {
-    "chai": "2.x.x",
+    "chai": "~4",
     "chai-connect-middleware": "0.3.x",
     "chai-oauth2orize-grant": "0.3.x"
   },

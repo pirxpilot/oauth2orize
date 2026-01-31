@@ -1,4 +1,14 @@
 
+2.0.1 / 2026-01-31
+==================
+
+ * upgrade chai to ~4
+ * modernize package.json
+ * remove unused MOCHAFLAGS
+ * update github actions
+ * upgrade `ufid` to 2.0.0
+ * fix package name in README
+
 2.0.0 / 2025-01-12
 ==================
 

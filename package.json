@@ -42,7 +42,7 @@
   "main": "./lib",
   "dependencies": {
     "debug": "~4",
-    "ufid": "~1"
+    "ufid": "~2.0.1"
   },
   "devDependencies": {
     "chai": "2.x.x",

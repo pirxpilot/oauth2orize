@@ -1,7 +1,5 @@
 check: test
 
-MOCHAFLAGS = --require ./test/bootstrap/node
-
 distclean:
 	-rm -r node_modules
 

@@ -46,7 +46,7 @@
     "ufid": "~2.0.1"
   },
   "devDependencies": {
-    "chai": "2.x.x",
+    "chai": "~4",
     "chai-connect-middleware": "0.3.x",
     "chai-oauth2orize-grant": "0.3.x"
   },

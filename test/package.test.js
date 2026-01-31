@@ -1,7 +1,7 @@
-const { before, describe, it } = require('node:test');
+const { describe, it } = require('node:test');
 const { expect } = require('chai');
 
-var oauth2orize = require('..'),
+var oauth2orize = require('../lib'),
   Server = require('../lib/server');
 
 describe('oauth2orize', function () {
